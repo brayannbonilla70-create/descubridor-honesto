@@ -1,0 +1,124 @@
+{
+  "hipotesis": "N/2 par \u2192 min_salto=4, N/2 impar \u2192 min_salto=8",
+  "previos": {
+    "70": {
+      "min_salto": 8,
+      "N2_par": false
+    },
+    "80": {
+      "min_salto": 4,
+      "N2_par": true
+    },
+    "90": {
+      "min_salto": 8,
+      "N2_par": false
+    }
+  },
+  "nuevos": {
+    "72": {
+      "N": 72,
+      "N2": 36,
+      "N2_par": true,
+      "prediccion": 4,
+      "min_salto": 4,
+      "saltos_unicos": [
+        4,
+        8,
+        12,
+        16,
+        20,
+        24,
+        28,
+        32,
+        36,
+        44
+      ],
+      "pct_mult4": 100.0,
+      "confirma": true
+    },
+    "74": {
+      "N": 74,
+      "N2": 37,
+      "N2_par": false,
+      "prediccion": 8,
+      "min_salto": 8,
+      "saltos_unicos": [
+        8,
+        16,
+        24,
+        32,
+        40,
+        48,
+        56,
+        64,
+        72
+      ],
+      "pct_mult4": 100.0,
+      "confirma": true
+    },
+    "76": {
+      "N": 76,
+      "N2": 38,
+      "N2_par": true,
+      "prediccion": 4,
+      "min_salto": 4,
+      "saltos_unicos": [
+        4,
+        8,
+        12,
+        16,
+        20,
+        24,
+        28,
+        32,
+        36,
+        44
+      ],
+      "pct_mult4": 100.0,
+      "confirma": true
+    },
+    "78": {
+      "N": 78,
+      "N2": 39,
+      "N2_par": false,
+      "prediccion": 8,
+      "min_salto": 8,
+      "saltos_unicos": [
+        8,
+        16,
+        24,
+        32,
+        48,
+        56,
+        64,
+        128
+      ],
+      "pct_mult4": 100.0,
+      "confirma": true
+    },
+    "100": {
+      "N": 100,
+      "N2": 50,
+      "N2_par": true,
+      "prediccion": 4,
+      "min_salto": 8,
+      "saltos_unicos": [
+        8,
+        12,
+        16,
+        20,
+        24,
+        32,
+        36,
+        40,
+        44,
+        48
+      ],
+      "pct_mult4": 100.0,
+      "confirma": false
+    }
+  },
+  "confirmaciones": 4,
+  "refutaciones": 1,
+  "ts": "2026-06-16 00:55:48"
+}

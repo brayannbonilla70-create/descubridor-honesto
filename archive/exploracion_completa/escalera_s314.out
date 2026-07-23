@@ -1,0 +1,10 @@
+ESCALERA LABS: N=70..200, 300 tandas  semilla=314
+Motor: tabú v3 (bloque + pool élite + tenure adaptativa)
+
+============================================================
+  PELDAÑO N=70  (óptimo=308)
+============================================================
+  arranques precalentados: mejor E=519  F=4.7206
+  tanda 1: NUEVO mejor E=383  F=6.3969
+  tanda 10: NUEVO mejor E=375  F=6.5333
+  ...tanda 10, mejor global E=375  (óptimo=308)

@@ -1,0 +1,380 @@
+{
+  "ts": "2026-06-15 19:59:55",
+  "A": {
+    "70": {
+      "N": 70,
+      "n_muestras": 15,
+      "E_media": 451.8,
+      "E_min": 415,
+      "E_max": 479,
+      "r_racha_max": 0.01,
+      "r_densidad": 0.0628,
+      "r_E_k_corta": -0.1395,
+      "r_E_k_media_larga": 0.5473
+    },
+    "75": {
+      "N": 75,
+      "n_muestras": 15,
+      "E_media": 512.2,
+      "E_min": 473,
+      "E_max": 553,
+      "r_racha_max": 0.178,
+      "r_densidad": 0.095,
+      "r_E_k_corta": 0.1418,
+      "r_E_k_media_larga": 0.2074
+    },
+    "80": {
+      "N": 80,
+      "n_muestras": 15,
+      "E_media": 601.6,
+      "E_min": 560,
+      "E_max": 628,
+      "r_racha_max": -0.2238,
+      "r_densidad": 0.0396,
+      "r_E_k_corta": -0.2486,
+      "r_E_k_media_larga": 0.308
+    },
+    "82": {
+      "N": 82,
+      "n_muestras": 15,
+      "E_media": 628.7,
+      "E_min": 561,
+      "E_max": 673,
+      "r_racha_max": 0.2714,
+      "r_densidad": 0.1094,
+      "r_E_k_corta": 0.5768,
+      "r_E_k_media_larga": 0.0226
+    },
+    "84": {
+      "N": 84,
+      "n_muestras": 15,
+      "E_media": 661.5,
+      "E_min": 550,
+      "E_max": 718,
+      "r_racha_max": -0.1182,
+      "r_densidad": -0.4184,
+      "r_E_k_corta": -0.1322,
+      "r_E_k_media_larga": 0.3912
+    },
+    "86": {
+      "N": 86,
+      "n_muestras": 15,
+      "E_media": 697.1,
+      "E_min": 647,
+      "E_max": 727,
+      "r_racha_max": 0.2939,
+      "r_densidad": -0.264,
+      "r_E_k_corta": 0.0654,
+      "r_E_k_media_larga": 0.113
+    },
+    "88": {
+      "N": 88,
+      "n_muestras": 15,
+      "E_media": 702.1,
+      "E_min": 596,
+      "E_max": 752,
+      "r_racha_max": 0.0743,
+      "r_densidad": 0.1239,
+      "r_E_k_corta": 0.2245,
+      "r_E_k_media_larga": 0.1117
+    },
+    "90": {
+      "N": 90,
+      "n_muestras": 15,
+      "E_media": 761.3,
+      "E_min": 701,
+      "E_max": 813,
+      "r_racha_max": 0.0382,
+      "r_densidad": 0.156,
+      "r_E_k_corta": 0.4834,
+      "r_E_k_media_larga": 0.3196
+    },
+    "N_estrella": 86
+  },
+  "B": {
+    "70": {
+      "N": 70,
+      "n_saltos": 15,
+      "pct_multiplos_4": 100.0,
+      "modulos_4": {
+        "0": 15
+      },
+      "saltos_unicos": [
+        8,
+        16,
+        24,
+        32,
+        40,
+        80
+      ],
+      "salto_max": 80,
+      "salto_min": 8
+    },
+    "80": {
+      "N": 80,
+      "n_saltos": 27,
+      "pct_multiplos_4": 100.0,
+      "modulos_4": {
+        "0": 27
+      },
+      "saltos_unicos": [
+        4,
+        8,
+        12,
+        16,
+        20,
+        24,
+        28,
+        32,
+        44,
+        48,
+        52,
+        60,
+        68,
+        72,
+        128
+      ],
+      "salto_max": 128,
+      "salto_min": 4
+    },
+    "90": {
+      "N": 90,
+      "n_saltos": 19,
+      "pct_multiplos_4": 100.0,
+      "modulos_4": {
+        "0": 19
+      },
+      "saltos_unicos": [
+        8,
+        16,
+        40,
+        48,
+        56,
+        64,
+        80
+      ],
+      "salto_max": 80,
+      "salto_min": 8
+    }
+  },
+  "C": {
+    "70": {
+      "N": 70,
+      "n_busquedas": 30,
+      "E_min": 383,
+      "E_max": 479,
+      "n_cuencas_distintas": 9,
+      "distribucion": [
+        [
+          383,
+          1
+        ],
+        [
+          415,
+          2
+        ],
+        [
+          431,
+          4
+        ],
+        [
+          439,
+          4
+        ],
+        [
+          447,
+          6
+        ],
+        [
+          455,
+          5
+        ],
+        [
+          463,
+          3
+        ],
+        [
+          471,
+          2
+        ],
+        [
+          479,
+          3
+        ]
+      ],
+      "diversidad_secuencias": {
+        "455": {
+          "total": 5,
+          "distintas": 5
+        },
+        "479": {
+          "total": 3,
+          "distintas": 3
+        },
+        "463": {
+          "total": 3,
+          "distintas": 3
+        },
+        "431": {
+          "total": 4,
+          "distintas": 4
+        },
+        "439": {
+          "total": 4,
+          "distintas": 4
+        },
+        "447": {
+          "total": 6,
+          "distintas": 6
+        },
+        "471": {
+          "total": 2,
+          "distintas": 2
+        },
+        "415": {
+          "total": 2,
+          "distintas": 2
+        },
+        "383": {
+          "total": 1,
+          "distintas": 1
+        }
+      },
+      "E_media": 447.3,
+      "E_moda": 447
+    },
+    "90": {
+      "N": 90,
+      "n_busquedas": 30,
+      "E_min": 677,
+      "E_max": 821,
+      "n_cuencas_distintas": 15,
+      "distribucion": [
+        [
+          677,
+          1
+        ],
+        [
+          693,
+          1
+        ],
+        [
+          717,
+          3
+        ],
+        [
+          725,
+          1
+        ],
+        [
+          741,
+          2
+        ],
+        [
+          749,
+          2
+        ],
+        [
+          757,
+          3
+        ],
+        [
+          765,
+          1
+        ],
+        [
+          773,
+          1
+        ],
+        [
+          781,
+          1
+        ],
+        [
+          789,
+          3
+        ],
+        [
+          797,
+          3
+        ],
+        [
+          805,
+          4
+        ],
+        [
+          813,
+          3
+        ],
+        [
+          821,
+          1
+        ]
+      ],
+      "diversidad_secuencias": {
+        "781": {
+          "total": 1,
+          "distintas": 1
+        },
+        "813": {
+          "total": 3,
+          "distintas": 3
+        },
+        "717": {
+          "total": 3,
+          "distintas": 3
+        },
+        "805": {
+          "total": 4,
+          "distintas": 4
+        },
+        "757": {
+          "total": 3,
+          "distintas": 3
+        },
+        "797": {
+          "total": 3,
+          "distintas": 3
+        },
+        "789": {
+          "total": 3,
+          "distintas": 3
+        },
+        "693": {
+          "total": 1,
+          "distintas": 1
+        },
+        "677": {
+          "total": 1,
+          "distintas": 1
+        },
+        "765": {
+          "total": 1,
+          "distintas": 1
+        },
+        "773": {
+          "total": 1,
+          "distintas": 1
+        },
+        "741": {
+          "total": 2,
+          "distintas": 2
+        },
+        "749": {
+          "total": 2,
+          "distintas": 2
+        },
+        "821": {
+          "total": 1,
+          "distintas": 1
+        },
+        "725": {
+          "total": 1,
+          "distintas": 1
+        }
+      },
+      "E_media": 768.5,
+      "E_moda": 805
+    }
+  }
+}

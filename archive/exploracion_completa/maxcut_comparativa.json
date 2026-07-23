@@ -1,0 +1,16 @@
+{
+  "similitudes": [
+    "Ambos tienen ret\u00edculo modular (constante diferente)",
+    "Ambos tienen estructura de \u00e1rbol de fallos",
+    "Ambos tienen transiciones de fase",
+    "Ambos tienen or\u00e1culo predictivo",
+    "Ambos son NP-hard"
+  ],
+  "diferencias": [
+    "LABS: ret\u00edculo m\u00e1s grueso (4Z), Max-Cut: m\u00e1s fino (1Z)",
+    "LABS: 34 fallos, Max-Cut: 27 fallos (100%)",
+    "LABS: una transici\u00f3n de fase, Max-Cut: m\u00faltiples",
+    "LABS: or\u00e1culo m\u00e1s preciso (96.6%), Max-Cut: en desarrollo"
+  ],
+  "conclusion": "Estructura universal con constantes espec\u00edficas"
+}

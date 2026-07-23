@@ -1,0 +1,23 @@
+{
+  "N": 80,
+  "ts": "2026-06-13 22:29:32",
+  "correlacion_empirica_500_muestras": -0.0277,
+  "E_media_racha_alta": 3102.51968503937,
+  "E_media_racha_baja": 3436.3636363636365,
+  "convergencia": {
+    "aleatorio": {
+      "media": 567.4,
+      "min": 536
+    },
+    "racha_insertada": {
+      "media": 576.2,
+      "min": 532
+    },
+    "racha_distribuida": {
+      "media": 570.6,
+      "min": 532
+    },
+    "mejora_ins_pct": -1.5509340853013869,
+    "mejora_dist_pct": -0.5639760310186898
+  }
+}

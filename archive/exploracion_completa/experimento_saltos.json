@@ -1,0 +1,115 @@
+{
+  "70": {
+    "N": 70,
+    "runs": 10,
+    "total_saltos": 13,
+    "salto_min": 8,
+    "salto_max": 56,
+    "tiene_salto_4": false,
+    "saltos_unicos": [
+      8,
+      16,
+      24,
+      32,
+      40,
+      48,
+      56
+    ],
+    "es_multiplo_8": false
+  },
+  "80": {
+    "N": 80,
+    "runs": 10,
+    "total_saltos": 12,
+    "salto_min": 12,
+    "salto_max": 52,
+    "tiene_salto_4": false,
+    "saltos_unicos": [
+      12,
+      16,
+      20,
+      24,
+      28,
+      36,
+      48,
+      52
+    ],
+    "es_multiplo_8": true
+  },
+  "88": {
+    "N": 88,
+    "runs": 10,
+    "total_saltos": 4,
+    "salto_min": 8,
+    "salto_max": 32,
+    "tiene_salto_4": false,
+    "saltos_unicos": [
+      8,
+      20,
+      32
+    ],
+    "es_multiplo_8": true
+  },
+  "90": {
+    "N": 90,
+    "runs": 10,
+    "total_saltos": 11,
+    "salto_min": 8,
+    "salto_max": 104,
+    "tiene_salto_4": false,
+    "saltos_unicos": [
+      8,
+      16,
+      24,
+      32,
+      40,
+      48,
+      56,
+      72,
+      104
+    ],
+    "es_multiplo_8": false
+  },
+  "92": {
+    "N": 92,
+    "runs": 10,
+    "total_saltos": 15,
+    "salto_min": 4,
+    "salto_max": 76,
+    "tiene_salto_4": true,
+    "saltos_unicos": [
+      4,
+      8,
+      12,
+      20,
+      32,
+      36,
+      44,
+      52,
+      56,
+      72,
+      76
+    ],
+    "es_multiplo_8": false
+  },
+  "100": {
+    "N": 100,
+    "runs": 10,
+    "total_saltos": 9,
+    "salto_min": 16,
+    "salto_max": 96,
+    "tiene_salto_4": false,
+    "saltos_unicos": [
+      16,
+      20,
+      48,
+      56,
+      60,
+      64,
+      68,
+      76,
+      96
+    ],
+    "es_multiplo_8": false
+  }
+}

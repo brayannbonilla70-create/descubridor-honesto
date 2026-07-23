@@ -1,0 +1,47 @@
+Arranque: E=140  (óptimo conocido 108)
+  ...it 1000, mejor E=140
+  it 1293: NUEVO mejor E=128  F=6.2500
+  ...it 2000, mejor E=128
+  ...it 3000, mejor E=128
+  ...it 4000, mejor E=128
+  ...it 5000, mejor E=128
+  ...it 6000, mejor E=128
+  ...it 7000, mejor E=128
+  ...it 8000, mejor E=128
+  ...it 9000, mejor E=128
+  ...it 10000, mejor E=128
+  ...it 11000, mejor E=128
+  ...it 12000, mejor E=128
+  ...it 13000, mejor E=128
+  ...it 14000, mejor E=128
+  it 14842: NUEVO mejor E=120  F=6.6667
+  ...it 15000, mejor E=120
+  ...it 16000, mejor E=120
+  ...it 17000, mejor E=120
+  ...it 18000, mejor E=120
+  ...it 19000, mejor E=120
+  ...it 20000, mejor E=120
+  ...it 21000, mejor E=120
+  ...it 22000, mejor E=120
+  ...it 23000, mejor E=120
+  ...it 24000, mejor E=120
+  ...it 25000, mejor E=120
+  ...it 26000, mejor E=120
+  ...it 27000, mejor E=120
+  ...it 28000, mejor E=120
+  ...it 29000, mejor E=120
+  ...it 30000, mejor E=120
+  ...it 31000, mejor E=120
+  ...it 32000, mejor E=120
+  ...it 33000, mejor E=120
+  ...it 34000, mejor E=120
+  ...it 35000, mejor E=120
+  ...it 36000, mejor E=120
+  ...it 37000, mejor E=120
+  ...it 38000, mejor E=120
+  ...it 39000, mejor E=120
+  ...it 40000, mejor E=120
+
+FIN N=40: mejor E=120  F=6.6667  óptimo conocido=108
+se quedó a 12 del óptimo (E=120)
+=== FIN ===

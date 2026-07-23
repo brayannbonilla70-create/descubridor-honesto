@@ -1,0 +1,179 @@
+{
+  "predicciones": [
+    {
+      "n": 10,
+      "densidad": 0.1,
+      "lineal": 2.0,
+      "arbol": 5.0,
+      "ensemble": 3.5
+    },
+    {
+      "n": 10,
+      "densidad": 0.3,
+      "lineal": 6.0,
+      "arbol": 10.0,
+      "ensemble": 8.0
+    },
+    {
+      "n": 10,
+      "densidad": 0.5,
+      "lineal": 10.0,
+      "arbol": 10.0,
+      "ensemble": 10.0
+    },
+    {
+      "n": 10,
+      "densidad": 0.7,
+      "lineal": 14.0,
+      "arbol": 15.0,
+      "ensemble": 14.5
+    },
+    {
+      "n": 10,
+      "densidad": 0.9,
+      "lineal": 18.0,
+      "arbol": 15.0,
+      "ensemble": 16.5
+    },
+    {
+      "n": 20,
+      "densidad": 0.1,
+      "lineal": 4.0,
+      "arbol": 10.0,
+      "ensemble": 7.0
+    },
+    {
+      "n": 20,
+      "densidad": 0.3,
+      "lineal": 12.0,
+      "arbol": 20.0,
+      "ensemble": 16.0
+    },
+    {
+      "n": 20,
+      "densidad": 0.5,
+      "lineal": 20.0,
+      "arbol": 20.0,
+      "ensemble": 20.0
+    },
+    {
+      "n": 20,
+      "densidad": 0.7,
+      "lineal": 28.0,
+      "arbol": 30.0,
+      "ensemble": 29.0
+    },
+    {
+      "n": 20,
+      "densidad": 0.9,
+      "lineal": 36.0,
+      "arbol": 30.0,
+      "ensemble": 33.0
+    },
+    {
+      "n": 30,
+      "densidad": 0.1,
+      "lineal": 6.0,
+      "arbol": 15.0,
+      "ensemble": 10.5
+    },
+    {
+      "n": 30,
+      "densidad": 0.3,
+      "lineal": 18.0,
+      "arbol": 30.0,
+      "ensemble": 24.0
+    },
+    {
+      "n": 30,
+      "densidad": 0.5,
+      "lineal": 30.0,
+      "arbol": 30.0,
+      "ensemble": 30.0
+    },
+    {
+      "n": 30,
+      "densidad": 0.7,
+      "lineal": 42.0,
+      "arbol": 45.0,
+      "ensemble": 43.5
+    },
+    {
+      "n": 30,
+      "densidad": 0.9,
+      "lineal": 54.0,
+      "arbol": 45.0,
+      "ensemble": 49.5
+    },
+    {
+      "n": 40,
+      "densidad": 0.1,
+      "lineal": 8.0,
+      "arbol": 20.0,
+      "ensemble": 14.0
+    },
+    {
+      "n": 40,
+      "densidad": 0.3,
+      "lineal": 24.0,
+      "arbol": 40.0,
+      "ensemble": 32.0
+    },
+    {
+      "n": 40,
+      "densidad": 0.5,
+      "lineal": 40.0,
+      "arbol": 40.0,
+      "ensemble": 40.0
+    },
+    {
+      "n": 40,
+      "densidad": 0.7,
+      "lineal": 56.0,
+      "arbol": 60.0,
+      "ensemble": 58.0
+    },
+    {
+      "n": 40,
+      "densidad": 0.9,
+      "lineal": 72.0,
+      "arbol": 60.0,
+      "ensemble": 66.0
+    },
+    {
+      "n": 50,
+      "densidad": 0.1,
+      "lineal": 10.0,
+      "arbol": 25.0,
+      "ensemble": 17.5
+    },
+    {
+      "n": 50,
+      "densidad": 0.3,
+      "lineal": 30.0,
+      "arbol": 50.0,
+      "ensemble": 40.0
+    },
+    {
+      "n": 50,
+      "densidad": 0.5,
+      "lineal": 50.0,
+      "arbol": 50.0,
+      "ensemble": 50.0
+    },
+    {
+      "n": 50,
+      "densidad": 0.7,
+      "lineal": 70.0,
+      "arbol": 75.0,
+      "ensemble": 72.5
+    },
+    {
+      "n": 50,
+      "densidad": 0.9,
+      "lineal": 90.0,
+      "arbol": 75.0,
+      "ensemble": 82.5
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "predicciones": [
+    {
+      "n": 10,
+      "densidad": 0.2,
+      "dificultad": 4.0
+    },
+    {
+      "n": 10,
+      "densidad": 0.4,
+      "dificultad": 8.0
+    },
+    {
+      "n": 10,
+      "densidad": 0.6,
+      "dificultad": 12.0
+    },
+    {
+      "n": 10,
+      "densidad": 0.8,
+      "dificultad": 16.0
+    },
+    {
+      "n": 20,
+      "densidad": 0.2,
+      "dificultad": 8.0
+    },
+    {
+      "n": 20,
+      "densidad": 0.4,
+      "dificultad": 16.0
+    },
+    {
+      "n": 20,
+      "densidad": 0.6,
+      "dificultad": 24.0
+    },
+    {
+      "n": 20,
+      "densidad": 0.8,
+      "dificultad": 32.0
+    },
+    {
+      "n": 30,
+      "densidad": 0.2,
+      "dificultad": 12.0
+    },
+    {
+      "n": 30,
+      "densidad": 0.4,
+      "dificultad": 24.0
+    },
+    {
+      "n": 30,
+      "densidad": 0.6,
+      "dificultad": 36.0
+    },
+    {
+      "n": 30,
+      "densidad": 0.8,
+      "dificultad": 48.0
+    },
+    {
+      "n": 40,
+      "densidad": 0.2,
+      "dificultad": 16.0
+    },
+    {
+      "n": 40,
+      "densidad": 0.4,
+      "dificultad": 32.0
+    },
+    {
+      "n": 40,
+      "densidad": 0.6,
+      "dificultad": 48.0
+    },
+    {
+      "n": 40,
+      "densidad": 0.8,
+      "dificultad": 64.0
+    },
+    {
+      "n": 50,
+      "densidad": 0.2,
+      "dificultad": 20.0
+    },
+    {
+      "n": 50,
+      "densidad": 0.4,
+      "dificultad": 40.0
+    },
+    {
+      "n": 50,
+      "densidad": 0.6,
+      "dificultad": 60.0
+    },
+    {
+      "n": 50,
+      "densidad": 0.8,
+      "dificultad": 80.0
+    }
+  ]
+}

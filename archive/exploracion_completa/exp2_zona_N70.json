@@ -1,0 +1,14 @@
+{
+  "aleatorio_standard": {
+    "E_media": 407.4,
+    "E_min": 359,
+    "F_min": 6.8245125348189415,
+    "iters_media": 50000.0
+  },
+  "zona_media_larga_baja": {
+    "E_media": 405.4,
+    "E_min": 375,
+    "F_min": 6.533333333333333,
+    "iters_media": 50000.0
+  }
+}

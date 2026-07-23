@@ -1,0 +1,16 @@
+{
+  "N": 100,
+  "ts": "2026-06-16 05:10:17",
+  "n_huellas": 5,
+  "E_min": 846,
+  "E_max": 918,
+  "correlaciones": {
+    "racha_max": 0.4947,
+    "E_k_larga": 0.4575,
+    "racha_mean": 0.329,
+    "E_k_media_larga": -0.1367,
+    "E_k_media_corta": 0.0942,
+    "densidad": -0.0704,
+    "E_k_corta": 0.0639
+  }
+}

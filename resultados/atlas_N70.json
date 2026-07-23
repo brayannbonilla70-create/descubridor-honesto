@@ -1,0 +1,11 @@
+{
+  "N": 70,
+  "ts": "2026-06-16 03:12:57",
+  "n_huellas": 10,
+  "E_min": 335,
+  "E_max": 455,
+  "correlaciones": {
+    "racha_max": 0.2781,
+    "racha_mean": -0.0233
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "N": 110,
+  "ts": "2026-06-16 02:49:21",
+  "huella_media_global": {
+    "densidad_global": {
+      "media": 0.5636,
+      "desv": 0,
+      "min": 0.5636,
+      "max": 0.5636
+    },
+    "racha_max": {
+      "media": 15.0,
+      "desv": 0,
+      "min": 15,
+      "max": 15
+    },
+    "racha_mean": {
+      "media": 2.037,
+      "desv": 0,
+      "min": 2.037,
+      "max": 2.037
+    },
+    "sim_reversa": {
+      "media": 0.5636,
+      "desv": 0,
+      "min": 0.5636,
+      "max": 0.5636
+    },
+    "sim_media_vuelta": {
+      "media": 0.5636,
+      "desv": 0,
+      "min": 0.5636,
+      "max": 0.5636
+    },
+    "antisim_exacta_count": 0,
+    "densidad_q1": {
+      "media": 0.7037,
+      "desv": 0
+    },
+    "densidad_q2": {
+      "media": 0.5556,
+      "desv": 0
+    },
+    "densidad_q3": {
+      "media": 0.4815,
+      "desv": 0
+    },
+    "densidad_q4": {
+      "media": 0.5172,
+      "desv": 0
+    },
+    "E_k_corta": {
+      "media": 298.0,
+      "desv": 0,
+      "pct_E": 30.4
+    },
+    "E_k_media_corta": {
+      "media": 281.0,
+      "desv": 0,
+      "pct_E": 28.7
+    },
+    "E_k_media_larga": {
+      "media": 230.0,
+      "desv": 0,
+      "pct_E": 23.5
+    },
+    "E_k_larga": {
+      "media": 170.0,
+      "desv": 0,
+      "pct_E": 17.4
+    },
+    "C_perfil": {
+      "C_1": {
+        "media": 3.0,
+        "desv": 0
+      },
+      "C_2": {
+        "media": -2.0,
+        "desv": 0
+      },
+      "C_3": {
+        "media": 5.0,
+        "desv": 0
+      },
+      "C_4": {
+        "media": 2.0,
+        "desv": 0
+      },
+      "C_5": {
+        "media": 1.0,
+        "desv": 0
+      },
+      "C_6": {
+        "media": 0.0,
+        "desv": 0
+      },
+      "C_7": {
+        "media": 9.0,
+        "desv": 0
+      },
+      "C_8": {
+        "media": 2.0,
+        "desv": 0
+      },
+      "C_9": {
+        "media": 1.0,
+        "desv": 0
+      },
+      "C_10": {
+        "media": 4.0,
+        "desv": 0
+      }
+    },
+    "n_total": 1
+  },
+  "correlaciones_con_E": {},
+  "por_nivel": {
+    "E > 450": {
+      "n": 1,
+      "E_media": 979.0,
+      "racha_max_media": 15.0,
+      "antisim_count": 0
+    }
+  }
+}

@@ -1,0 +1,177 @@
+{
+  "131": {
+    "N": 131,
+    "mod4": 3,
+    "tiene_4": true,
+    "pct": 10.0,
+    "cumple": true
+  },
+  "132": {
+    "N": 132,
+    "mod4": 0,
+    "tiene_4": true,
+    "pct": 5.0,
+    "cumple": true
+  },
+  "137": {
+    "N": 137,
+    "mod4": 1,
+    "tiene_4": true,
+    "pct": 10.0,
+    "cumple": true
+  },
+  "139": {
+    "N": 139,
+    "mod4": 3,
+    "tiene_4": false,
+    "pct": 0.0,
+    "cumple": false
+  },
+  "140": {
+    "N": 140,
+    "mod4": 0,
+    "tiene_4": false,
+    "pct": 0.0,
+    "cumple": false
+  },
+  "144": {
+    "N": 144,
+    "mod4": 0,
+    "tiene_4": true,
+    "pct": 5.0,
+    "cumple": true
+  },
+  "149": {
+    "N": 149,
+    "mod4": 1,
+    "tiene_4": false,
+    "pct": 0.0,
+    "cumple": false
+  },
+  "151": {
+    "N": 151,
+    "mod4": 3,
+    "tiene_4": false,
+    "pct": 0.0,
+    "cumple": false
+  },
+  "156": {
+    "N": 156,
+    "mod4": 0,
+    "tiene_4": false,
+    "pct": 0.0,
+    "cumple": false
+  },
+  "157": {
+    "N": 157,
+    "mod4": 1,
+    "tiene_4": true,
+    "pct": 5.0,
+    "cumple": true
+  },
+  "160": {
+    "N": 160,
+    "mod4": 0,
+    "tiene_4": false,
+    "pct": 0.0,
+    "cumple": false
+  },
+  "163": {
+    "N": 163,
+    "mod4": 3,
+    "tiene_4": true,
+    "pct": 5.0,
+    "cumple": true
+  },
+  "167": {
+    "N": 167,
+    "mod4": 3,
+    "tiene_4": true,
+    "pct": 10.0,
+    "cumple": true
+  },
+  "168": {
+    "N": 168,
+    "mod4": 0,
+    "tiene_4": false,
+    "pct": 0.0,
+    "cumple": false
+  },
+  "173": {
+    "N": 173,
+    "mod4": 1,
+    "tiene_4": true,
+    "pct": 10.0,
+    "cumple": true
+  },
+  "179": {
+    "N": 179,
+    "mod4": 3,
+    "tiene_4": true,
+    "pct": 5.0,
+    "cumple": true
+  },
+  "180": {
+    "N": 180,
+    "mod4": 0,
+    "tiene_4": false,
+    "pct": 0.0,
+    "cumple": false
+  },
+  "181": {
+    "N": 181,
+    "mod4": 1,
+    "tiene_4": false,
+    "pct": 0.0,
+    "cumple": false
+  },
+  "191": {
+    "N": 191,
+    "mod4": 3,
+    "tiene_4": false,
+    "pct": 0.0,
+    "cumple": false
+  },
+  "192": {
+    "N": 192,
+    "mod4": 0,
+    "tiene_4": false,
+    "pct": 0.0,
+    "cumple": false
+  },
+  "193": {
+    "N": 193,
+    "mod4": 1,
+    "tiene_4": true,
+    "pct": 10.0,
+    "cumple": true
+  },
+  "196": {
+    "N": 196,
+    "mod4": 0,
+    "tiene_4": true,
+    "pct": 5.0,
+    "cumple": true
+  },
+  "197": {
+    "N": 197,
+    "mod4": 1,
+    "tiene_4": false,
+    "pct": 0.0,
+    "cumple": false
+  },
+  "199": {
+    "N": 199,
+    "mod4": 3,
+    "tiene_4": false,
+    "pct": 0.0,
+    "cumple": false
+  },
+  "200": {
+    "N": 200,
+    "mod4": 0,
+    "tiene_4": false,
+    "pct": 0.0,
+    "cumple": false
+  }
+}

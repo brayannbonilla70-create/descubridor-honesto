@@ -1,0 +1,14 @@
+=== VALIDACIÓN contra óptimos REALES (fuerza bruta) ===
+  N=13: E=6  F=14.0833  óptimo real=6  ÓPTIMO ✓
+  N=18: E=25  F=6.4800  óptimo real=25  ÓPTIMO ✓
+  N=19: E=29  F=6.2241  óptimo real=29  ÓPTIMO ✓
+  N=20: E=26  F=7.6923  óptimo real=26  ÓPTIMO ✓
+
+PASA: el buscador alcanza los óptimos reales
+
+=== Mar adentro (mejor F hallado) ===
+   N        E         F
+  30       59    7.6271
+  40      136    5.8824
+  50      209    5.9809
+  60      298    6.0403

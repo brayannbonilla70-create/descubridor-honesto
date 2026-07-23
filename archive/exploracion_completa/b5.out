@@ -1,0 +1,15 @@
+  tanda 1: mejor global E=116  F=6.8966  (óptimo 108)
+  tanda 2: mejor global E=116  F=6.8966  (óptimo 108)
+  tanda 3: mejor global E=116  F=6.8966  (óptimo 108)
+  tanda 4: mejor global E=116  F=6.8966  (óptimo 108)
+  tanda 5: mejor global E=116  F=6.8966  (óptimo 108)
+  tanda 6: mejor global E=116  F=6.8966  (óptimo 108)
+  tanda 7: mejor global E=116  F=6.8966  (óptimo 108)
+  tanda 8: mejor global E=116  F=6.8966  (óptimo 108)
+  tanda 9: mejor global E=116  F=6.8966  (óptimo 108)
+  tanda 10: mejor global E=108  F=7.4074  (óptimo 108)
+
+FIN N=40: E=108  F=7.4074  óptimo OEIS=108
+¡ÓPTIMO ALCANZADO ✓!  La tabú lo logró.
+secuencia: ++-+++-+++-+++----+---++++---+-++-+--+-+
+=== FIN ===
